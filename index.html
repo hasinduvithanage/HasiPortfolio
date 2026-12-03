@@ -3,85 +3,421 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hasindu Vithanage — Portfolio</title>
-  <meta name="description" content="Hasindu Sathsara Vithanage — Computer Science student in Melbourne, Australia." />
-  <style>
-    body {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 48px 24px;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      color: #222;
-      background: #fff;
-      line-height: 1.65;
-    }
-    a { color: #0066cc; }
-    h1 { font-size: 2rem; margin: 0 0 4px; }
-    h2 { font-size: 1.25rem; margin: 40px 0 12px; }
-    .tagline { color: #666; margin: 0 0 8px; }
-    .links { margin-bottom: 8px; }
-    .links a { margin-right: 16px; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 14px; }
-    .lang { color: #888; font-size: 0.9rem; }
-    footer { margin-top: 48px; color: #999; font-size: 0.85rem; }
-  </style>
+  <title>Hasindu Vithanage | ML &amp; Backend Engineer</title>
+  <meta name="description" content="Hasindu Vithanage: final-year Computer Science (AI) student at Swinburne, Melbourne. ML engineer and backend developer building computer vision models, NestJS APIs and data tools." />
+  <meta name="theme-color" content="#0b0f17" />
+  <meta property="og:title" content="Hasindu Vithanage | ML &amp; Backend Engineer" />
+  <meta property="og:description" content="Computer vision, backend APIs and data tools. Final-year Computer Science (AI) at Swinburne, Melbourne." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.hasindu.dedyn.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%237cf0c5'%3EHV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-  <h1>Hasindu Sathsara Vithanage</h1>
-  <p class="tagline">A passionate Computer Science student in Melbourne, Australia.</p>
-  <p class="links">
-    <a href="https://github.com/hasinduvithanage">GitHub</a>
-    <a href="https://www.linkedin.com/in/hasindu-vithanage-394080307/">LinkedIn</a>
-    <a href="mailto:hasinduvithanage@gmail.com">Email</a>
-  </p>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-  <h2>About</h2>
-  <p>
-    I'm a Computer Science student based in Melbourne, interested in Machine Learning, data, and AI technologies. Below are some of the projects
-    I've been working on.
-  </p>
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">HV<span>.</span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-  <h2>Projects</h2>
-  <ul>
-    <li>
-      <a href="https://github.com/hasinduvithanage/KIOSC_Data_Cleaner">KIOSC Data Cleaner</a>
-      — Desktop app for KIOSC survey data cleaning.
-      <span class="lang">Python</span>
-    </li>
-    <li>
-      <a href="https://github.com/hasinduvithanage/Inference_Engine_For_Propositional_Logic">Inference Engine for Propositional Logic</a>
-      — An inference engine built for a Horn-form knowledge base that reads input files and returns true or false.
-      <span class="lang">Python</span>
-    </li>
-    <li>
-      <a href="https://github.com/hasinduvithanage/StockPrediction">Stock Prediction</a>
-      — Stock price prediction project.
-      <span class="lang">Python</span>
-    </li>
-    <li>
-      <a href="https://github.com/hasinduvithanage/SentimentAnalysisProject">Sentiment Analysis Project</a>
-      — Sentiment analysis experiments in a Jupyter Notebook.
-      <span class="lang">Jupyter Notebook</span>
-    </li>
-    <li>
-      <a href="https://github.com/hasinduvithanage/Cloud-Architecture-Design-with-AWS">Cloud Architecture Design with AWS</a>
-      — Cloud architecture design work using AWS.
-    </li>
-    <li>
-      <a href="https://github.com/hasinduvithanage/Cloud_Survey_Data_Cleaner">Cloud Survey Data Cleaner</a>
-      — Survey data cleaning tool.
-      <span class="lang">Python</span>
-    </li>
-  </ul>
-  <p><a href="https://github.com/hasinduvithanage?tab=repositories">See all repositories →</a></p>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Open to graduate roles from 2027 · Melbourne</p>
+        <h1 class="reveal" style="--d:1">Hi, I'm Hasindu.<br /><span class="grad">I build <span id="typed" aria-live="polite">ML systems</span><span class="caret" aria-hidden="true">|</span></span></h1>
+        <p class="lead reveal" style="--d:2">
+          Final-year Computer Science (AI) student at Swinburne. I train computer vision models, build the
+          backend APIs that serve them, and turn messy data into tools people actually use.
+        </p>
+        <div class="cta reveal" style="--d:3">
+          <a class="btn primary magnetic" href="#projects">See my work</a>
+          <a class="btn ghost magnetic" href="mailto:hasinduvithanage@gmail.com">Get in touch</a>
+        </div>
+        <ul class="socials reveal" style="--d:4">
+          <li><a href="https://github.com/hasinduvithanage" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/hasindu-vithanage-394080307/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="mailto:hasinduvithanage@gmail.com">hasinduvithanage@gmail.com</a></li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
+    </section>
 
-  <footer>
-    &copy; <span id="year"></span> Hasindu Vithanage
+    <!-- STATS -->
+    <section class="stats container" aria-label="Highlights">
+      <div class="stat reveal"><strong data-count="2" data-suffix="+ yrs">0</strong><span>working in tech, alongside my degree</span></div>
+      <div class="stat reveal" style="--d:1"><strong data-count="1" data-suffix="st">0</strong><span>place, Hackathon ThinkTank26 (captain)</span></div>
+      <div class="stat reveal" style="--d:2"><strong data-count="6">0</strong><span>person capstone team, real industry client</span></div>
+      <div class="stat reveal" style="--d:3"><strong data-count="50" data-suffix="+">0</strong><span>students taught in STEM workshops</span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <span class="num">01</span>
+        <h2>About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a final-year Bachelor of Computer Science student majoring in Artificial Intelligence at
+            Swinburne University of Technology, graduating in December 2026.
+          </p>
+          <p>
+            Most of my work sits where machine learning meets real software. On the SafeBuildAI capstone I trained
+            a YOLO hazard detection model, served an EfficientNet-B3 classifier with Grad-CAM explanations, and led
+            the NestJS and PostgreSQL backend. At Focus Bear I worked on a Node.js backend in an Agile team and wrote
+            promptfoo tests for its AI features.
+          </p>
+          <p>
+            Two years at KIOSC taught me to solve problems live, in front of a room of students, and to build tools
+            for people who don't write code. I like clear handover docs, honest estimates and teams that ship.
+          </p>
+        </div>
+        <aside class="about-card reveal" style="--d:1">
+          <h3>Right now</h3>
+          <ul class="checks">
+            <li>Finishing my degree (AI major), Dec 2026</li>
+            <li>Looking for graduate ML, AI or software roles</li>
+            <li>Building with AI coding tools every day</li>
+            <li>Working with Children Check holder</li>
+          </ul>
+          <div class="focus-tags">
+            <span>Computer Vision</span><span>Backend APIs</span><span>MLOps</span><span>Data pipelines</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <span class="num">02</span>
+        <h2>Experience</h2>
+      </div>
+
+      <ol class="timeline">
+        <span class="timeline-line" aria-hidden="true"><span></span></span>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <div class="tl-meta"><span>Mar 2026 – Nov 2026</span><span class="tag">Capstone · Industry client</span></div>
+            <h3>ML Engineer &amp; Backend Lead <span class="at">· SafeBuildAI</span></h3>
+            <p>AI safety platform that spots hazards on construction sites, built by a 6-person team for a real client.</p>
+            <ul>
+              <li>Trained and fine-tuned a YOLO model for real-time construction hazard detection.</li>
+              <li>Served an EfficientNet-B3 classifier with Grad-CAM heatmaps so users can see why the model flagged a hazard.</li>
+              <li>Built the NestJS and PostgreSQL backend that runs inference and stores results.</li>
+              <li>Wrote the handover documentation for the client.</li>
+            </ul>
+            <div class="chips"><span>PyTorch</span><span>YOLO</span><span>EfficientNet-B3</span><span>Grad-CAM</span><span>NestJS</span><span>PostgreSQL</span></div>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <div class="tl-meta"><span>Feb 2026 – May 2026</span><span class="tag">Internship</span></div>
+            <h3>Backend Developer Intern <span class="at">· Focus Bear</span></h3>
+            <p>Productivity app that helps people with ADHD build routines and stay focused.</p>
+            <ul>
+              <li>Helped improve the Node.js backend of the app.</li>
+              <li>Wrote a large set of promptfoo tests to check the app's AI prompts and outputs.</li>
+              <li>Worked in sprints in an Agile team and fixed bugs raised in code reviews.</li>
+            </ul>
+            <div class="chips"><span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>promptfoo</span><span>Agile / Scrum</span></div>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <div class="tl-meta"><span>Feb 2026 – Present</span><span class="tag">Casual</span></div>
+            <h3>Admin Assistant <span class="at">· KIOSC, Swinburne</span></h3>
+            <p>Alongside my admin duties, I built tools that save the team time:</p>
+            <ul>
+              <li>A data pipeline that takes Excel data, converts it to CSV, validates it and loads it into Dataverse.</li>
+              <li>A scheduling tool for program bookings across the school year.</li>
+              <li>A Unity game program for visiting students.</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>Dataverse</span><span>Data validation</span><span>Unity</span></div>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <div class="tl-meta"><span>Jan 2025 – Jan 2026</span><span class="tag">Full-time placement</span></div>
+            <h3>Systems Coordinator <span class="at">· KIOSC, Swinburne</span></h3>
+            <p>Ran the technology behind STEM programs for school students at Swinburne's science and innovation centre.</p>
+            <ul>
+              <li>Kept VR headsets, drones, 3D printers and laser cutters running for live classes.</li>
+              <li>Troubleshot hardware and software problems in real time with educators and technicians.</li>
+              <li>Built Python and Power Platform tools (Power BI, Power Apps, Power Automate) for program data.</li>
+              <li>Presented my placement at Swinburne Open Day and supervised a work experience student.</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>Power BI</span><span>Power Apps</span><span>Power Automate</span><span>VR</span><span>Drones</span></div>
+          </div>
+        </li>
+
+        <li class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt">
+            <div class="tl-meta"><span>Nov 2026</span><span class="tag win">Winner</span></div>
+            <h3>Team Captain <span class="at">· Hackathon ThinkTank26</span></h3>
+            <p>
+              Led a team of people who met on the day to first place. I got us agreeing on a direction fast,
+              settled disagreements under time pressure and kept everyone focused through to the final pitch.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <span class="num">03</span>
+        <h2>Selected projects</h2>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="ml" aria-pressed="false">AI &amp; ML</button>
+        <button class="filter" data-filter="web" aria-pressed="false">Full-stack</button>
+        <button class="filter" data-filter="tools" aria-pressed="false">Tools &amp; data</button>
+      </div>
+
+      <div class="projects">
+        <article class="project featured reveal" data-cat="ml web">
+          <div class="project-top">
+            <span class="badge win">🏆 Hackathon winner</span>
+            <span class="lang">JavaScript</span>
+          </div>
+          <h3>WhyNotMe</h3>
+          <p>
+            Our winning ThinkTank26 idea. When a job you applied for is filled, WhyNotMe compares your CV with the
+            people who got hired or interviewed and tells you exactly what to fix, without ever showing anyone's CV.
+            An explainable rules engine weighs must-have skills, experience and referees, and employers can tag the
+            deciding factors behind a hire.
+          </p>
+          <div class="chips"><span>JavaScript</span><span>Explainable scoring</span><span>Product design</span></div>
+        </article>
+
+        <article class="project featured reveal" style="--d:1" data-cat="ml web">
+          <div class="project-top">
+            <span class="badge">Capstone</span>
+            <span class="lang">Python · TypeScript</span>
+          </div>
+          <h3>SafeBuildAI</h3>
+          <p>
+            Construction safety platform for an industry client. A YOLO model detects hazards in site images, an
+            EfficientNet-B3 classifier explains its calls with Grad-CAM heatmaps, and a NestJS + PostgreSQL backend
+            runs inference and stores the results.
+          </p>
+          <div class="chips"><span>YOLO</span><span>EfficientNet-B3</span><span>Grad-CAM</span><span>NestJS</span><span>PostgreSQL</span></div>
+        </article>
+
+        <article class="project reveal" data-cat="web">
+          <div class="project-top">
+            <span class="badge">Full-stack ML</span>
+            <span class="lang">Python · React</span>
+          </div>
+          <h3>Flight Price Prediction</h3>
+          <p>
+            Web app that predicts flight ticket prices. FastAPI serves several scikit-learn models (Random Forest,
+            Extra Trees and more), and a React front end shows predictions, model metrics and EDA charts.
+          </p>
+          <div class="chips"><span>FastAPI</span><span>React</span><span>scikit-learn</span></div>
+          <a class="project-link" href="https://github.com/hasinduvithanage/InnovationProject" target="_blank" rel="noopener">View code ↗</a>
+        </article>
+
+        <article class="project reveal" style="--d:1" data-cat="ml">
+          <div class="project-top">
+            <span class="badge">Deep learning</span>
+            <span class="lang">Python</span>
+          </div>
+          <h3>Stock Price Prediction</h3>
+          <p>
+            Multi-step stock forecasting that combines ARIMA for linear trends with LSTM and GRU networks for
+            non-linear patterns, evaluated with RMSE and shown with candlestick and boxplot charts.
+          </p>
+          <div class="chips"><span>TensorFlow</span><span>LSTM / GRU</span><span>ARIMA</span></div>
+          <a class="project-link" href="https://github.com/hasinduvithanage/StockPrediction" target="_blank" rel="noopener">View code ↗</a>
+        </article>
+
+        <article class="project reveal" data-cat="tools">
+          <div class="project-top">
+            <span class="badge">Used at KIOSC</span>
+            <span class="lang">Python</span>
+          </div>
+          <h3>KIOSC Survey Data Cleaner</h3>
+          <p>
+            Turns inconsistent survey CSVs into clean, analysis-ready files for three survey types. Started as an
+            offline desktop app for non-technical staff, then rebuilt as a Flask web app so anyone can use it from a browser.
+          </p>
+          <div class="chips"><span>Python</span><span>Flask</span><span>pandas</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hasinduvithanage/Cloud_Survey_Data_Cleaner" target="_blank" rel="noopener">Web app ↗</a>
+            <a class="project-link" href="https://github.com/hasinduvithanage/KIOSC_Data_Cleaner" target="_blank" rel="noopener">Desktop app ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal" style="--d:1" data-cat="tools">
+          <div class="project-top">
+            <span class="badge">Used at KIOSC</span>
+            <span class="lang">Python</span>
+          </div>
+          <h3>KIOSC Program Scheduler</h3>
+          <p>
+            A scheduling tool, run with Claude Code, that helps KIOSC plan its programs across the calendar year
+            and handle program bookings.
+          </p>
+          <div class="chips"><span>Python</span><span>AI coding tools</span><span>Scheduling</span></div>
+        </article>
+
+        <article class="project reveal" data-cat="tools">
+          <div class="project-top">
+            <span class="badge">Software design</span>
+            <span class="lang">Java</span>
+          </div>
+          <h3>Delivery Management System</h3>
+          <p>
+            Object-oriented Java system for a delivery business, with a Swing GUI and a console app over one facade.
+            Covers all 9 required tasks: requests, quotes, staff allocation, payments, tracking and statistics.
+          </p>
+          <div class="chips"><span>Java 21</span><span>Swing</span><span>OOP design patterns</span></div>
+        </article>
+
+        <article class="project reveal" style="--d:1" data-cat="ml">
+          <div class="project-top">
+            <span class="badge">Classic AI</span>
+            <span class="lang">Python</span>
+          </div>
+          <h3>Propositional Logic Inference Engine</h3>
+          <p>
+            Reads a Horn-form knowledge base and a query, then proves it true or false using truth table,
+            forward chaining and backward chaining.
+          </p>
+          <div class="chips"><span>Python</span><span>Logic</span><span>Search</span></div>
+          <a class="project-link" href="https://github.com/hasinduvithanage/Inference_Engine_For_Propositional_Logic" target="_blank" rel="noopener">View code ↗</a>
+        </article>
+
+        <article class="project reveal" data-cat="ml">
+          <div class="project-top">
+            <span class="badge">NLP</span>
+            <span class="lang">Jupyter</span>
+          </div>
+          <h3>Sentiment Analysis</h3>
+          <p>Review analytics MVP that reads customer reviews and works out how people feel about a product.</p>
+          <div class="chips"><span>Python</span><span>NLP</span><span>Jupyter</span></div>
+          <a class="project-link" href="https://github.com/hasinduvithanage/SentimentAnalysisProject" target="_blank" rel="noopener">View code ↗</a>
+        </article>
+
+        <article class="project reveal" style="--d:1" data-cat="tools">
+          <div class="project-top">
+            <span class="badge">Cloud</span>
+            <span class="lang">AWS</span>
+          </div>
+          <h3>Cloud Architecture on AWS</h3>
+          <p>Serverless, event-driven AWS design for a growing media business, built for scale, security and cost.</p>
+          <div class="chips"><span>Lambda</span><span>CloudFront</span><span>S3</span><span>DynamoDB</span><span>SQS</span></div>
+          <a class="project-link" href="https://github.com/hasinduvithanage/Cloud-Architecture-Design-with-AWS" target="_blank" rel="noopener">View code ↗</a>
+        </article>
+      </div>
+
+      <p class="more reveal"><a href="https://github.com/hasinduvithanage?tab=repositories" target="_blank" rel="noopener">See everything on GitHub →</a></p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <div class="section-head reveal">
+        <span class="num">04</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Machine learning</h3>
+          <p>PyTorch, TensorFlow / Keras, scikit-learn, CNNs, LSTMs, Transformers, transfer learning</p>
+        </div>
+        <div class="skill-group reveal" style="--d:1">
+          <h3>Computer vision</h3>
+          <p>YOLO object detection, EfficientNet, Grad-CAM, facial recognition (FaceNet / DeepFace)</p>
+        </div>
+        <div class="skill-group reveal" style="--d:2">
+          <h3>Backend</h3>
+          <p>NestJS, Node.js, FastAPI, Flask, REST API design, PostgreSQL, Docker</p>
+        </div>
+        <div class="skill-group reveal">
+          <h3>MLOps &amp; testing</h3>
+          <p>GitHub Actions CI/CD, DVC / DagsHub model versioning, promptfoo LLM testing</p>
+        </div>
+        <div class="skill-group reveal" style="--d:1">
+          <h3>Languages</h3>
+          <p>Python, TypeScript / JavaScript, Java, C++, SQL</p>
+        </div>
+        <div class="skill-group reveal" style="--d:2">
+          <h3>Data &amp; tools</h3>
+          <p>pandas, NumPy, D3, Power BI, Power Apps, Dataverse, AWS, Git, Jira, Confluence</p>
+        </div>
+      </div>
+
+      <div class="marquee reveal" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Python</span><span>PyTorch</span><span>YOLO</span><span>NestJS</span><span>PostgreSQL</span><span>TypeScript</span><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>TensorFlow</span><span>React</span><span>AWS</span>
+          <span>Python</span><span>PyTorch</span><span>YOLO</span><span>NestJS</span><span>PostgreSQL</span><span>TypeScript</span><span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>TensorFlow</span><span>React</span><span>AWS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <span class="num">05</span>
+        <h2>Let's build something.</h2>
+        <p>I'm looking for graduate roles in machine learning, AI and software engineering from 2027. If you think I'd be a good fit for your team, I'd love to talk.</p>
+        <div class="cta">
+          <a class="btn primary magnetic" href="mailto:hasinduvithanage@gmail.com">Email me</a>
+          <a class="btn ghost magnetic" href="https://www.linkedin.com/in/hasindu-vithanage-394080307/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; <span id="year"></span> Hasindu Vithanage · Melbourne, Australia</span>
+    <a href="#top">Back to top ↑</a>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script src="assets/main.js" defer></script>
 </body>
 </html>
