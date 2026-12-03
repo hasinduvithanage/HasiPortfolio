@@ -20,12 +20,12 @@
     try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <div class="progress" aria-hidden="true"><span></span></div>
   <div class="cursor-glow" aria-hidden="true"></div>
 
-  <header class="nav" id="top">
+  <header class="nav">
     <a class="brand" href="#top" aria-label="Back to top">HV<span>.</span></a>
     <nav aria-label="Main">
       <ul class="nav-links">
@@ -60,12 +60,12 @@
         </p>
         <div class="cta reveal" style="--d:3">
           <a class="btn primary magnetic" href="#projects">See my work</a>
-          <a class="btn ghost magnetic" href="mailto:hasinduvithanage@gmail.com">Get in touch</a>
+          <a class="btn ghost magnetic" href="#contact">Get in touch</a>
         </div>
         <ul class="socials reveal" style="--d:4">
           <li><a href="https://github.com/hasinduvithanage" target="_blank" rel="noopener">GitHub ↗</a></li>
           <li><a href="https://www.linkedin.com/in/hasindu-vithanage-394080307/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-          <li><a href="mailto:hasinduvithanage@gmail.com">hasinduvithanage@gmail.com</a></li>
+          <li><a class="email-link" href="mailto:hasinduvithanage@gmail.com">hasinduvithanage@gmail.com</a></li>
         </ul>
       </div>
       <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
@@ -76,7 +76,7 @@
       <div class="stat reveal"><strong data-count="2" data-suffix="+ yrs">0</strong><span>working in tech, alongside my degree</span></div>
       <div class="stat reveal" style="--d:1"><strong data-count="1" data-suffix="st">0</strong><span>place, Hackathon ThinkTank26 (captain)</span></div>
       <div class="stat reveal" style="--d:2"><strong data-count="6">0</strong><span>person capstone team, real industry client</span></div>
-      <div class="stat reveal" style="--d:3"><strong data-count="50" data-suffix="+">0</strong><span>students taught in STEM workshops</span></div>
+      <div class="stat reveal" style="--d:3"><strong data-count="10" data-suffix="+">0</strong><span>projects built across ML, backend and data</span></div>
     </section>
 
     <!-- ABOUT -->
@@ -98,7 +98,7 @@
             promptfoo tests for its AI features.
           </p>
           <p>
-            Two years at KIOSC taught me to solve problems live, in front of a room of students, and to build tools
+            Two years at KIOSC taught me to solve problems live, during live school programs, and to build tools
             for people who don't write code. I like clear handover docs, honest estimates and teams that ship.
           </p>
         </div>
@@ -405,8 +405,10 @@
         <span class="num">05</span>
         <h2>Let's build something.</h2>
         <p>I'm looking for graduate roles in machine learning, AI and software engineering from 2027. If you think I'd be a good fit for your team, I'd love to talk.</p>
+        <p class="email-line"><a class="email-link" href="mailto:hasinduvithanage@gmail.com">hasinduvithanage@gmail.com</a></p>
         <div class="cta">
-          <a class="btn primary magnetic" href="mailto:hasinduvithanage@gmail.com">Email me</a>
+          <a class="btn primary magnetic email-link" href="mailto:hasinduvithanage@gmail.com">Email me</a>
+          <button class="btn ghost magnetic" type="button" id="copy-email">Copy email address</button>
           <a class="btn ghost magnetic" href="https://www.linkedin.com/in/hasindu-vithanage-394080307/" target="_blank" rel="noopener">Connect on LinkedIn</a>
         </div>
       </div>
@@ -417,6 +419,8 @@
     <span>&copy; <span id="year"></span> Hasindu Vithanage · Melbourne, Australia</span>
     <a href="#top">Back to top ↑</a>
   </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/main.js" defer></script>
 </body>

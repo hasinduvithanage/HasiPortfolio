@@ -15,6 +15,49 @@
     try { localStorage.setItem("theme", next); } catch (e) { /* storage unavailable */ }
   });
 
+  /* ---------- Back to top ---------- */
+  document.querySelectorAll('a[href="#top"]').forEach((a) => a.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    history.replaceState(null, "", location.pathname);
+  }));
+
+  /* ---------- Email: copy the address as well, since mailto: does nothing without a mail app ---------- */
+  const EMAIL = "hasinduvithanage@gmail.com";
+  const toast = document.querySelector(".toast");
+  let toastTimer;
+  const showToast = (msg) => {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 3200);
+  };
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      return true;
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = EMAIL; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      ta.remove();
+      return ok;
+    }
+  };
+  document.querySelectorAll(".email-link").forEach((a) => a.addEventListener("click", async () => {
+    // Let the mailto: link open the mail app, and copy the address in case none is set up.
+    const ok = await copyEmail();
+    showToast(ok ? `Opening your mail app. ${EMAIL} is also copied to your clipboard.` : `Email me at ${EMAIL}`);
+  }));
+  const copyBtn = document.getElementById("copy-email");
+  if (copyBtn) copyBtn.addEventListener("click", async () => {
+    const ok = await copyEmail();
+    showToast(ok ? `Copied ${EMAIL}` : `Email me at ${EMAIL}`);
+  });
+
   /* ---------- Mobile menu ---------- */
   const nav = document.querySelector(".nav");
   const menuBtn = document.getElementById("menu-toggle");

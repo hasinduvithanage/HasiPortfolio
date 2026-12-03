@@ -261,6 +261,19 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .contact-card p { color: var(--muted); max-width: 560px; margin: 0 auto; font-size: 1.08rem; }
 .contact-card .cta { justify-content: center; margin-bottom: 0; }
 
+.email-line { margin-top: 18px !important; font-family: "JetBrains Mono", monospace; font-size: 1rem !important; }
+.email-line a { color: var(--accent); border-bottom: 1px dashed color-mix(in srgb, var(--accent) 50%, transparent); }
+button.btn { font: inherit; font-weight: 600; font-size: 0.98rem; color: var(--text); cursor: pointer; }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed; left: 50%; top: 84px; z-index: 80; max-width: calc(100vw - 32px);
+  padding: 12px 20px; border-radius: 12px; border: 1px solid var(--border);
+  background: var(--bg-2); color: var(--text); box-shadow: var(--shadow); font-size: 0.92rem; text-align: center;
+  transform: translate(-50%, -12px); opacity: 0; pointer-events: none; transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
 /* ---------- Footer ---------- */
 .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 60px; padding-bottom: 40px; color: var(--faint); font-size: 0.88rem; position: relative; z-index: 2; }
 .footer a:hover { color: var(--accent); }
