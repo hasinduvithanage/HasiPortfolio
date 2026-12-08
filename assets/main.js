@@ -15,6 +15,22 @@
     try { localStorage.setItem("theme", next); } catch (e) { /* storage unavailable */ }
   });
 
+  /* ---------- Always open at the top ----------
+     Mobile browsers reopen a tab at its last URL and scroll position, so after tapping
+     "Projects" in the menu the site kept reopening on #projects. Keep section links out of
+     the URL and start every visit at the top. */
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  window.scrollTo(0, 0);
+  window.addEventListener("pageshow", (e) => { if (e.persisted) window.scrollTo(0, 0); });
+
+  document.querySelectorAll('a[href^="#"]:not([href="#top"])').forEach((a) => a.addEventListener("click", (e) => {
+    const target = document.querySelector(a.getAttribute("href"));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  }));
+
   /* ---------- Back to top ---------- */
   document.querySelectorAll('a[href="#top"]').forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault();
